@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Product,Category,Region,Salesperson,Quantity,Unit_Price,Total_Revenue
+TXN1000,23-11-2024,Mobile Phone,Electronics,East,Karthik,1,23037,23037
+TXN1001,24-04-2024,Headphones,Accessories,North,Divya,2,5271,10542
+TXN1002,17-01-2024,Laptop,Electronics,South,Ananya,2,53895,107790
+TXN1003,14-10-2024,Tablet,Electronics,South,Arjun,9,29718,267462
+TXN1004,28-10-2024,Smartwatch,Accessories,South,Divya,1,13108,13108
+TXN1005,23-06-2024,Smartwatch,Accessories,East,Ravi,3,10881,32643
+TXN1006,17-02-2024,Monitor,Peripherals,East,Meena,2,17470,34940
+TXN1007,23-01-2024,Mouse,Peripherals,West,Ravi,9,-589,-5301
+TXN1008,09-10-2024,Smartwatch,Accessories,East,Karthik,10,13626,136260
+TXN1009,26-12-2024,Mobile Phone,Electronics,South,Meena,1,22708,22708
+TXN1010,10-02-2024,Tablet,Electronics,East,Arjun,2,29556,59112
+TXN1011,21-11-2024,Keyboard,Accessories,East,Karthik,3,2016,6048
+TXN1012,09-12-2024,Smartwatch,Accessories,South,Karthik,2,12495,24990
+TXN1013,24-03-2024,Mouse,Peripherals,South,Suresh,7,5,35
+TXN1014,29-01-2024,Tablet,Electronics,East,Divya,1,31297,31297
+TXN1015,17-05-2024,Mobile Phone,Electronics,East,Karthik,4,23740,94960
+TXN1016,01-12-2024,Mouse,Peripherals,West,Priya,7,2523,17661
+TXN1017,15-05-2024,Headphones,Accessories,East,Divya,4,5551,22204
+TXN1018,25-10-2024,Monitor,Peripherals,South,Arjun,6,16898,101388
+TXN1019,16-02-2024,Laptop,Electronics,South,Divya,2,53626,107252
+TXN1020,01-11-2024,Mobile Phone,Electronics,West,Meena,7,21563,150941
+TXN1021,10-10-2024,Laptop,Electronics,East,Suresh,2,55792,111584
+TXN1022,27-02-2024,Smartwatch,Accessories,West,Ananya,7,10647,74529
+TXN1023,14-05-2024,Headphones,Accessories,North,Meena,9,6238,56142
+TXN1024,23-11-2024,Tablet,Electronics,South,Ananya,3,29531,88593
+TXN1025,02-11-2024,Keyboard,Accessories,North,Suresh,8,579,4632
+TXN1026,06-06-2024,Tablet,Electronics,North,Ravi,1,28986,28986
+TXN1027,05-09-2024,Mobile Phone,Electronics,South,Priya,9,23136,208224
+TXN1028,03-12-2024,Mouse,Peripherals,East,Divya,9,-424,-3816
+TXN1029,18-04-2024,Tablet,Electronics,East,Arjun,5,29634,148170
+TXN1030,21-09-2024,Mouse,Peripherals,South,Ravi,2,-85,-170
+TXN1031,22-06-2024,Laptop,Electronics,South,Karthik,10,55268,552680
+TXN1032,04-01-2024,Mobile Phone,Electronics,North,Ananya,1,20937,20937
+TXN1033,18-06-2024,Mobile Phone,Electronics,East,Arjun,9,20974,188766
+TXN1034,19-04-2024,Headphones,Accessories,West,Karthik,10,4860,48600
+TXN1035,30-08-2024,Monitor,Peripherals,North,Divya,4,16386,65544
+TXN1036,30-06-2024,Monitor,Peripherals,North,Ravi,7,17912,125384
+TXN1037,01-02-2024,Monitor,Peripherals,North,Karthik,6,19279,115674
+TXN1038,08-04-2024,Tablet,Electronics,South,Divya,9,29837,268533
+TXN1039,03-04-2024,Smartwatch,Accessories,North,Arjun,8,11023,88184
+TXN1040,08-10-2024,Mobile Phone,Electronics,North,Ravi,1,22671,22671
+TXN1041,01-05-2024,Headphones,Accessories,West,Karthik,7,4489,31423
+TXN1042,24-07-2024,Laptop,Electronics,North,Divya,3,54552,163656
+TXN1043,15-05-2024,Mouse,Peripherals,West,Priya,5,632,3160
+TXN1044,07-04-2024,Smartwatch,Accessories,North,Ananya,4,13967,55868
+TXN1045,09-06-2024,Laptop,Electronics,West,Priya,1,55392,55392
+TXN1046,30-01-2024,Mobile Phone,Electronics,North,Karthik,3,20280,60840
+TXN1047,25-07-2024,Mobile Phone,Electronics,North,Ravi,10,21008,210080
+TXN1048,02-08-2024,Keyboard,Accessories,East,Karthik,5,1336,6680
+TXN1049,15-05-2024,Monitor,Peripherals,East,Arjun,3,18751,56253
+TXN1050,10-06-2024,Mobile Phone,Electronics,North,Ravi,1,21877,21877
+TXN1051,02-10-2024,Tablet,Electronics,South,Suresh,9,29086,261774
+TXN1052,05-02-2024,Tablet,Electronics,South,Arjun,6,29167,175002
+TXN1053,05-10-2024,Smartwatch,Accessories,North,Meena,10,13305,133050
+TXN1054,05-12-2024,Mobile Phone,Electronics,North,Ravi,3,21083,63249
+TXN1055,10-10-2024,Headphones,Accessories,South,Suresh,5,3654,18270
+TXN1056,14-04-2024,Smartwatch,Accessories,East,Ananya,9,12001,108009
+TXN1057,17-02-2024,Monitor,Peripherals,North,Suresh,5,16180,80900
+TXN1058,07-03-2024,Smartwatch,Accessories,West,Divya,3,13036,39108
+TXN1059,14-10-2024,Laptop,Electronics,South,Ananya,2,53308,106616
+TXN1060,08-07-2024,Headphones,Accessories,North,Meena,7,3022,21154
+TXN1061,05-07-2024,Laptop,Electronics,South,Ravi,6,53860,323160
+TXN1062,30-06-2024,Monitor,Peripherals,South,Karthik,10,19069,190690
+TXN1063,24-03-2024,Headphones,Accessories,South,Suresh,7,2601,18207
+TXN1064,29-07-2024,Tablet,Electronics,North,Divya,5,28652,143260
+TXN1065,20-01-2024,Mouse,Peripherals,West,Suresh,4,-283,-1132
+TXN1066,05-06-2024,Tablet,Electronics,South,Divya,4,28096,112384
+TXN1067,17-06-2024,Smartwatch,Accessories,East,Suresh,2,13960,27920
+TXN1068,24-11-2024,Monitor,Peripherals,North,Ravi,9,17356,156204
+TXN1069,13-05-2024,Headphones,Accessories,East,Ananya,10,6442,64420
+TXN1070,25-02-2024,Monitor,Peripherals,East,Divya,6,18984,113904
+TXN1071,06-11-2024,Mobile Phone,Electronics,South,Meena,7,23684,165788
+TXN1072,23-01-2024,Monitor,Peripherals,South,Suresh,1,18129,18129
+TXN1073,08-08-2024,Mobile Phone,Electronics,East,Ravi,6,22552,135312
+TXN1074,02-06-2024,Smartwatch,Accessories,West,Meena,7,11336,79352
+TXN1075,10-10-2024,Headphones,Accessories,West,Priya,4,4222,16888
+TXN1076,11-11-2024,Smartwatch,Accessories,North,Meena,7,12244,85708
+TXN1077,26-05-2024,Tablet,Electronics,East,Arjun,7,31218,218526
+TXN1078,14-08-2024,Mouse,Peripherals,West,Priya,4,993,3972
+TXN1079,03-12-2024,Mobile Phone,Electronics,East,Ravi,5,22111,110555
+TXN1080,30-04-2024,Smartwatch,Accessories,South,Priya,4,13303,53212
+TXN1081,13-01-2024,Laptop,Electronics,North,Arjun,4,54946,219784
+TXN1082,31-07-2024,Tablet,Electronics,West,Karthik,7,30024,210168
+TXN1083,16-03-2024,Laptop,Electronics,West,Karthik,2,56188,112376
+TXN1084,31-03-2024,Mouse,Peripherals,South,Ravi,1,1183,1183
+TXN1085,21-08-2024,Headphones,Accessories,East,Arjun,8,5234,41872
+TXN1086,09-11-2024,Monitor,Peripherals,South,Arjun,9,17826,160434
+TXN1087,18-08-2024,Smartwatch,Accessories,East,Arjun,4,13440,53760
+TXN1088,16-11-2024,Tablet,Electronics,North,Meena,5,29801,149005
+TXN1089,30-04-2024,Smartwatch,Accessories,North,Priya,6,11309,67854
+TXN1090,18-03-2024,Tablet,Electronics,South,Karthik,7,30842,215894
+TXN1091,02-02-2024,Monitor,Peripherals,West,Divya,7,17355,121485
+TXN1092,01-02-2024,Tablet,Electronics,North,Divya,7,29595,207165
+TXN1093,01-09-2024,Laptop,Electronics,West,Divya,6,54223,325338
+TXN1094,02-10-2024,Tablet,Electronics,East,Divya,8,28898,231184
+TXN1095,05-09-2024,Laptop,Electronics,West,Priya,7,54376,380632
+TXN1096,27-08-2024,Headphones,Accessories,North,Divya,10,4687,46870
+TXN1097,30-10-2024,Laptop,Electronics,West,Priya,2,55632,111264
+TXN1098,24-08-2024,Headphones,Accessories,West,Suresh,1,3565,3565
+TXN1099,18-04-2024,Mouse,Peripherals,West,Meena,6,282,1692
+TXN1100,03-08-2024,Smartwatch,Accessories,North,Ananya,2,11926,23852
+TXN1101,28-06-2024,Tablet,Electronics,North,Ananya,2,31199,62398
+TXN1102,06-05-2024,Tablet,Electronics,South,Karthik,1,30544,30544
+TXN1103,05-03-2024,Mouse,Peripherals,South,Arjun,2,1210,2420
+TXN1104,24-12-2024,Smartwatch,Accessories,North,Priya,6,10687,64122
+TXN1105,08-06-2024,Mobile Phone,Electronics,East,Divya,10,20105,201050
+TXN1106,22-07-2024,Tablet,Electronics,South,Ravi,2,30425,60850
+TXN1107,22-12-2024,Smartwatch,Accessories,North,Ananya,10,13299,132990
+TXN1108,26-06-2024,Monitor,Peripherals,East,Ananya,6,16282,97692
+TXN1109,03-08-2024,Mouse,Peripherals,East,Arjun,2,675,1350
+TXN1110,28-12-2024,Headphones,Accessories,East,Arjun,7,3221,22547
+TXN1111,26-08-2024,Monitor,Peripherals,East,Karthik,10,17099,170990
+TXN1112,14-02-2024,Smartwatch,Accessories,West,Divya,8,10998,87984
+TXN1113,21-06-2024,Laptop,Electronics,East,Priya,8,56485,451880
+TXN1114,06-09-2024,Tablet,Electronics,East,Suresh,6,31267,187602
+TXN1115,23-05-2024,Smartwatch,Accessories,South,Ravi,9,10041,90369
+TXN1116,03-05-2024,Monitor,Peripherals,South,Arjun,8,18274,146192
+TXN1117,26-11-2024,Mouse,Peripherals,North,Ravi,8,2147,17176
+TXN1118,30-05-2024,Tablet,Electronics,South,Meena,7,30833,215831
+TXN1119,05-12-2024,Keyboard,Accessories,East,Divya,8,2767,22136
+TXN1120,08-10-2024,Keyboard,Accessories,West,Meena,6,3378,20268
+TXN1121,05-06-2024,Smartwatch,Accessories,South,Suresh,4,10494,41976
+TXN1122,02-03-2024,Headphones,Accessories,West,Meena,4,3386,13544
+TXN1123,28-10-2024,Smartwatch,Accessories,South,Meena,2,13410,26820
+TXN1124,26-04-2024,Keyboard,Accessories,North,Priya,3,1738,5214
+TXN1125,20-05-2024,Laptop,Electronics,East,Priya,1,55266,55266
+TXN1126,22-11-2024,Mouse,Peripherals,North,Meena,2,2474,4948
+TXN1127,28-08-2024,Mouse,Peripherals,South,Ananya,8,295,2360
+TXN1128,09-05-2024,Mouse,Peripherals,North,Divya,2,2267,4534
+TXN1129,08-09-2024,Mobile Phone,Electronics,North,Priya,10,22578,225780
+TXN1130,17-03-2024,Smartwatch,Accessories,North,Divya,2,11016,22032
+TXN1131,06-11-2024,Tablet,Electronics,West,Arjun,9,29558,266022
+TXN1132,01-06-2024,Monitor,Peripherals,North,Ravi,5,18329,91645
+TXN1133,16-04-2024,Tablet,Electronics,North,Priya,5,30705,153525
+TXN1134,02-05-2024,Headphones,Accessories,South,Ananya,9,2807,25263
+TXN1135,28-07-2024,Mouse,Peripherals,East,Ananya,10,824,8240
+TXN1136,28-04-2024,Smartwatch,Accessories,West,Ravi,5,12879,64395
+TXN1137,17-12-2024,Tablet,Electronics,South,Divya,5,31226,156130
+TXN1138,28-02-2024,Tablet,Electronics,East,Priya,3,31720,95160
+TXN1139,06-02-2024,Laptop,Electronics,East,Meena,3,56246,168738
+TXN1140,12-08-2024,Mobile Phone,Electronics,East,Divya,8,22820,182560
+TXN1141,19-05-2024,Mouse,Peripherals,North,Divya,8,-771,-6168
+TXN1142,14-06-2024,Smartwatch,Accessories,South,Ananya,1,10374,10374
+TXN1143,10-12-2024,Smartwatch,Accessories,South,Arjun,10,10164,101640
+TXN1144,22-09-2024,Mouse,Peripherals,West,Arjun,5,-357,-1785
+TXN1145,16-02-2024,Mouse,Peripherals,East,Suresh,6,572,3432
+TXN1146,09-12-2024,Mobile Phone,Electronics,West,Arjun,3,21350,64050
+TXN1147,27-05-2024,Monitor,Peripherals,West,Ravi,9,16150,145350
+TXN1148,10-06-2024,Smartwatch,Accessories,West,Ananya,6,10474,62844
+TXN1149,02-12-2024,Mouse,Peripherals,South,Suresh,7,-878,-6146
+TXN1150,14-11-2024,Mouse,Peripherals,North,Karthik,8,2012,16096
+TXN1151,16-05-2024,Headphones,Accessories,West,Ravi,5,4294,21470
+TXN1152,15-01-2024,Tablet,Electronics,North,Divya,3,29272,87816
+TXN1153,17-02-2024,Tablet,Electronics,North,Priya,2,29890,59780
+TXN1154,12-09-2024,Smartwatch,Accessories,East,Divya,9,12889,116001
+TXN1155,04-09-2024,Mouse,Peripherals,South,Divya,4,770,3080
+TXN1156,07-04-2024,Headphones,Accessories,West,Suresh,2,3631,7262
+TXN1157,16-09-2024,Smartwatch,Accessories,East,Arjun,1,11158,11158
+TXN1158,17-03-2024,Mouse,Peripherals,East,Suresh,9,883,7947
+TXN1159,09-10-2024,Monitor,Peripherals,East,Karthik,8,19820,158560
+TXN1160,23-12-2024,Tablet,Electronics,South,Divya,10,29568,295680
+TXN1161,23-01-2024,Keyboard,Accessories,West,Divya,8,3388,27104
+TXN1162,05-12-2024,Headphones,Accessories,North,Priya,8,6451,51608
+TXN1163,14-09-2024,Keyboard,Accessories,West,Ravi,2,4080,8160
+TXN1164,26-09-2024,Mouse,Peripherals,South,Divya,1,1859,1859
+TXN1165,01-12-2024,Headphones,Accessories,East,Suresh,2,4423,8846
+TXN1166,15-11-2024,Monitor,Peripherals,East,Divya,2,19488,38976
+TXN1167,11-06-2024,Mouse,Peripherals,North,Karthik,9,-953,-8577
+TXN1168,19-11-2024,Smartwatch,Accessories,North,Divya,4,13058,52232
+TXN1169,20-02-2024,Mobile Phone,Electronics,East,Ananya,8,20681,165448
+TXN1170,24-01-2024,Keyboard,Accessories,East,Suresh,1,1701,1701
+TXN1171,08-08-2024,Headphones,Accessories,West,Priya,4,4675,18700
+TXN1172,28-03-2024,Headphones,Accessories,West,Karthik,2,4996,9992
+TXN1173,11-09-2024,Headphones,Accessories,East,Arjun,4,4388,17552
+TXN1174,10-05-2024,Laptop,Electronics,East,Priya,8,56691,453528
+TXN1175,07-02-2024,Mouse,Peripherals,East,Divya,6,1306,7836
+TXN1176,19-12-2024,Smartwatch,Accessories,East,Karthik,8,13462,107696
+TXN1177,15-07-2024,Mouse,Peripherals,West,Suresh,2,-129,-258
+TXN1178,21-10-2024,Smartwatch,Accessories,West,Meena,5,10089,50445
+TXN1179,05-01-2024,Laptop,Electronics,West,Meena,10,56052,560520
+TXN1180,27-04-2024,Keyboard,Accessories,South,Meena,4,3107,12428
+TXN1181,13-12-2024,Headphones,Accessories,North,Meena,2,6200,12400
+TXN1182,13-08-2024,Laptop,Electronics,South,Ravi,10,54494,544940
+TXN1183,31-05-2024,Keyboard,Accessories,South,Priya,7,1219,8533
+TXN1184,03-10-2024,Keyboard,Accessories,East,Priya,9,2555,22995
+TXN1185,11-05-2024,Mouse,Peripherals,East,Ravi,5,1957,9785
+TXN1186,27-08-2024,Mobile Phone,Electronics,South,Divya,3,23089,69267
+TXN1187,12-10-2024,Keyboard,Accessories,West,Ananya,2,3738,7476
+TXN1188,15-05-2024,Mobile Phone,Electronics,East,Divya,8,21509,172072
+TXN1189,22-11-2024,Keyboard,Accessories,South,Arjun,2,3264,6528
+TXN1190,13-01-2024,Keyboard,Accessories,North,Arjun,10,1406,14060
+TXN1191,24-12-2024,Smartwatch,Accessories,South,Ananya,7,10477,73339
+TXN1192,20-01-2024,Smartwatch,Accessories,North,Karthik,8,10475,83800
+TXN1193,02-10-2024,Headphones,Accessories,East,Divya,7,4358,30506
+TXN1194,27-10-2024,Headphones,Accessories,North,Arjun,7,5182,36274
+TXN1195,11-11-2024,Monitor,Peripherals,East,Karthik,5,16134,80670
+TXN1196,15-08-2024,Mouse,Peripherals,East,Ravi,4,2403,9612
+TXN1197,17-12-2024,Keyboard,Accessories,East,Ananya,9,4193,37737
+TXN1198,22-07-2024,Smartwatch,Accessories,North,Arjun,4,13965,55860
+TXN1199,16-02-2024,Tablet,Electronics,North,Ananya,10,31977,319770
+TXN1200,19-06-2024,Tablet,Electronics,South,Ravi,3,31223,93669
+TXN1201,10-10-2024,Tablet,Electronics,South,Suresh,10,28884,288840
+TXN1202,16-03-2024,Laptop,Electronics,South,Priya,5,56516,282580
+TXN1203,03-10-2024,Smartwatch,Accessories,North,Priya,3,10450,31350
+TXN1204,08-01-2024,Keyboard,Accessories,East,Ananya,4,2911,11644
+TXN1205,30-03-2024,Smartwatch,Accessories,West,Ravi,1,10519,10519
+TXN1206,02-02-2024,Mouse,Peripherals,East,Ravi,8,2086,16688
+TXN1207,19-08-2024,Tablet,Electronics,East,Arjun,10,28177,281770
+TXN1208,25-11-2024,Laptop,Electronics,West,Divya,1,54961,54961
+TXN1209,17-12-2024,Mobile Phone,Electronics,West,Ravi,8,22917,183336
+TXN1210,11-02-2024,Keyboard,Accessories,North,Priya,10,1107,11070
+TXN1211,20-05-2024,Keyboard,Accessories,East,Arjun,7,2946,20622
+TXN1212,15-09-2024,Monitor,Peripherals,North,Karthik,2,19248,38496
+TXN1213,08-08-2024,Mouse,Peripherals,East,Arjun,4,594,2376
+TXN1214,23-07-2024,Monitor,Peripherals,West,Suresh,2,17280,34560
+TXN1215,06-12-2024,Smartwatch,Accessories,South,Arjun,6,13905,83430
+TXN1216,04-02-2024,Mobile Phone,Electronics,West,Ravi,2,20381,40762
+TXN1217,09-07-2024,Headphones,Accessories,East,Ravi,9,2745,24705
+TXN1218,29-07-2024,Keyboard,Accessories,North,Meena,7,4055,28385
+TXN1219,03-11-2024,Smartwatch,Accessories,South,Priya,6,10424,62544
+TXN1220,02-12-2024,Mouse,Peripherals,North,Suresh,4,2370,9480
+TXN1221,11-10-2024,Keyboard,Accessories,East,Karthik,2,3623,7246
+TXN1222,07-08-2024,Laptop,Electronics,East,Ananya,10,56805,568050
+TXN1223,02-04-2024,Smartwatch,Accessories,East,Suresh,5,13774,68870
+TXN1224,04-01-2024,Headphones,Accessories,West,Ravi,3,4819,14457
+TXN1225,13-03-2024,Laptop,Electronics,South,Divya,2,56056,112112
+TXN1226,02-08-2024,Mouse,Peripherals,East,Meena,6,-456,-2736
+TXN1227,15-06-2024,Mobile Phone,Electronics,South,Ananya,1,20637,20637
+TXN1228,11-12-2024,Mobile Phone,Electronics,West,Arjun,5,21814,109070
+TXN1229,06-11-2024,Mouse,Peripherals,South,Ravi,7,18,126
+TXN1230,25-06-2024,Monitor,Peripherals,West,Meena,2,17160,34320
+TXN1231,24-01-2024,Tablet,Electronics,North,Ananya,7,30454,213178
+TXN1232,14-04-2024,Smartwatch,Accessories,South,Meena,4,13143,52572
+TXN1233,28-05-2024,Keyboard,Accessories,West,Divya,2,531,1062
+TXN1234,30-03-2024,Headphones,Accessories,South,Suresh,7,4681,32767
+TXN1235,06-02-2024,Monitor,Peripherals,North,Arjun,1,17786,17786
+TXN1236,09-02-2024,Keyboard,Accessories,West,Divya,10,2258,22580
+TXN1237,28-05-2024,Mobile Phone,Electronics,East,Priya,7,20085,140595
+TXN1238,12-11-2024,Mouse,Peripherals,West,Ravi,6,-740,-4440
+TXN1239,04-05-2024,Monitor,Peripherals,North,Divya,10,17640,176400
+TXN1240,07-06-2024,Keyboard,Accessories,South,Ravi,4,1864,7456
+TXN1241,18-09-2024,Mobile Phone,Electronics,South,Suresh,9,22088,198792
+TXN1242,28-06-2024,Headphones,Accessories,South,Meena,4,2921,11684
+TXN1243,11-04-2024,Headphones,Accessories,North,Priya,10,3126,31260
+TXN1244,17-11-2024,Mouse,Peripherals,West,Suresh,8,1990,15920
+TXN1245,17-11-2024,Keyboard,Accessories,North,Arjun,3,2301,6903
+TXN1246,14-08-2024,Smartwatch,Accessories,North,Suresh,5,12422,62110
+TXN1247,16-09-2024,Mobile Phone,Electronics,West,Ananya,5,21891,109455
+TXN1248,30-01-2024,Keyboard,Accessories,North,Divya,5,814,4070
+TXN1249,24-08-2024,Laptop,Electronics,South,Suresh,8,56723,453784
+TXN1250,05-11-2024,Mouse,Peripherals,North,Arjun,9,-483,-4347
+TXN1251,22-02-2024,Keyboard,Accessories,South,Ananya,2,2566,5132
+TXN1252,06-05-2024,Mouse,Peripherals,South,Suresh,8,1046,8368
+TXN1253,09-07-2024,Smartwatch,Accessories,East,Ananya,7,11674,81718
+TXN1254,19-11-2024,Keyboard,Accessories,North,Divya,2,1850,3700
+TXN1255,25-05-2024,Smartwatch,Accessories,South,Suresh,10,13576,135760
+TXN1256,11-02-2024,Headphones,Accessories,West,Priya,6,3770,22620
+TXN1257,31-10-2024,Mobile Phone,Electronics,West,Suresh,5,22289,111445
+TXN1258,06-03-2024,Mobile Phone,Electronics,East,Ananya,7,22082,154574
+TXN1259,04-07-2024,Smartwatch,Accessories,South,Suresh,3,13895,41685
+TXN1260,05-09-2024,Tablet,Electronics,South,Ravi,4,28563,114252
+TXN1261,31-05-2024,Mobile Phone,Electronics,North,Suresh,9,23157,208413
+TXN1262,12-11-2024,Headphones,Accessories,South,Priya,10,4043,40430
+TXN1263,02-04-2024,Headphones,Accessories,West,Suresh,8,2678,21424
+TXN1264,12-12-2024,Tablet,Electronics,East,Arjun,8,30500,244000
+TXN1265,29-04-2024,Tablet,Electronics,West,Karthik,5,31955,159775
+TXN1266,07-07-2024,Mouse,Peripherals,East,Divya,8,2051,16408
+TXN1267,14-09-2024,Monitor,Peripherals,South,Priya,3,19345,58035
+TXN1268,08-05-2024,Laptop,Electronics,East,Ravi,8,56580,452640
+TXN1269,30-12-2024,Mobile Phone,Electronics,South,Meena,5,20343,101715
+TXN1270,18-08-2024,Headphones,Accessories,South,Arjun,7,2875,20125
+TXN1271,27-06-2024,Laptop,Electronics,West,Suresh,7,53218,372526
+TXN1272,30-04-2024,Monitor,Peripherals,South,Ananya,2,17535,35070
+TXN1273,12-06-2024,Mobile Phone,Electronics,South,Priya,6,23241,139446
+TXN1274,20-01-2024,Smartwatch,Accessories,South,Arjun,8,12851,102808
+TXN1275,17-08-2024,Laptop,Electronics,East,Karthik,2,53077,106154
+TXN1276,17-03-2024,Monitor,Peripherals,East,Karthik,2,19179,38358
+TXN1277,03-06-2024,Mobile Phone,Electronics,West,Arjun,1,20976,20976
+TXN1278,02-02-2024,Mobile Phone,Electronics,North,Karthik,8,22444,179552
+TXN1279,14-03-2024,Smartwatch,Accessories,East,Karthik,7,10006,70042
+TXN1280,19-10-2024,Monitor,Peripherals,North,Suresh,3,18721,56163
+TXN1281,04-02-2024,Laptop,Electronics,West,Ananya,7,56577,396039
+TXN1282,21-11-2024,Monitor,Peripherals,North,Suresh,6,17038,102228
+TXN1283,04-02-2024,Keyboard,Accessories,North,Suresh,4,3502,14008
+TXN1284,09-03-2024,Laptop,Electronics,East,Priya,6,55236,331416
+TXN1285,16-12-2024,Mouse,Peripherals,South,Priya,8,1487,11896
+TXN1286,02-02-2024,Mouse,Peripherals,South,Ananya,1,101,101
+TXN1287,12-04-2024,Laptop,Electronics,East,Divya,6,56823,340938
+TXN1288,05-10-2024,Mouse,Peripherals,South,Meena,5,-951,-4755
+TXN1289,01-07-2024,Laptop,Electronics,North,Suresh,6,54119,324714
+TXN1290,11-08-2024,Monitor,Peripherals,West,Suresh,8,19664,157312
+TXN1291,05-04-2024,Mouse,Peripherals,East,Ravi,8,404,3232
+TXN1292,05-08-2024,Mobile Phone,Electronics,South,Meena,7,22467,157269
+TXN1293,13-06-2024,Mobile Phone,Electronics,East,Meena,2,21343,42686
+TXN1294,16-08-2024,Monitor,Peripherals,West,Suresh,3,18825,56475
+TXN1295,16-08-2024,Laptop,Electronics,West,Meena,6,55518,333108
+TXN1296,23-11-2024,Laptop,Electronics,West,Suresh,2,55749,111498
+TXN1297,19-09-2024,Headphones,Accessories,West,Ananya,1,3084,3084
+TXN1298,05-03-2024,Mobile Phone,Electronics,East,Suresh,4,23188,92752
+TXN1299,15-07-2024,Laptop,Electronics,West,Suresh,10,53628,536280
+TXN1300,09-07-2024,Mouse,Peripherals,South,Suresh,2,1250,2500
+TXN1301,22-07-2024,Keyboard,Accessories,North,Ananya,5,1522,7610
+TXN1302,05-04-2024,Mouse,Peripherals,North,Meena,9,485,4365
+TXN1303,13-05-2024,Mouse,Peripherals,East,Arjun,4,1406,5624
+TXN1304,12-04-2024,Mobile Phone,Electronics,North,Arjun,3,23493,70479
+TXN1305,29-03-2024,Mouse,Peripherals,East,Suresh,2,2219,4438
+TXN1306,29-12-2024,Mobile Phone,Electronics,East,Meena,9,22220,199980
+TXN1307,21-03-2024,Headphones,Accessories,South,Ravi,6,4583,27498
+TXN1308,12-04-2024,Headphones,Accessories,West,Ananya,4,5737,22948
+TXN1309,03-07-2024,Keyboard,Accessories,South,Ravi,8,3791,30328
+TXN1310,03-02-2024,Smartwatch,Accessories,West,Divya,7,12936,90552
+TXN1311,28-07-2024,Mobile Phone,Electronics,East,Ravi,3,23982,71946
+TXN1312,18-08-2024,Mouse,Peripherals,South,Priya,9,311,2799
+TXN1313,07-03-2024,Monitor,Peripherals,North,Ravi,9,19730,177570
+TXN1314,22-09-2024,Headphones,Accessories,South,Suresh,5,3174,15870
+TXN1315,29-12-2024,Tablet,Electronics,East,Ravi,6,31880,191280
+TXN1316,08-05-2024,Tablet,Electronics,South,Meena,9,29124,262116
+TXN1317,10-11-2024,Mobile Phone,Electronics,South,Priya,9,22625,203625
+TXN1318,28-03-2024,Keyboard,Accessories,North,Ravi,10,668,6680
+TXN1319,24-01-2024,Smartwatch,Accessories,West,Ananya,4,13141,52564
+TXN1320,11-09-2024,Smartwatch,Accessories,South,Divya,5,11978,59890
+TXN1321,01-06-2024,Mouse,Peripherals,North,Priya,2,1720,3440
+TXN1322,13-08-2024,Monitor,Peripherals,South,Suresh,8,17902,143216
+TXN1323,06-11-2024,Headphones,Accessories,East,Suresh,6,6028,36168
+TXN1324,23-07-2024,Headphones,Accessories,North,Suresh,6,4609,27654
+TXN1325,03-05-2024,Mouse,Peripherals,West,Karthik,2,-5,-10
+TXN1326,13-03-2024,Mobile Phone,Electronics,West,Divya,1,21188,21188
+TXN1327,07-05-2024,Headphones,Accessories,East,Karthik,6,6324,37944
+TXN1328,22-03-2024,Mouse,Peripherals,West,Meena,9,812,7308
+TXN1329,11-09-2024,Laptop,Electronics,West,Arjun,2,56871,113742
+TXN1330,03-05-2024,Tablet,Electronics,North,Ananya,10,29445,294450
+TXN1331,24-05-2024,Mouse,Peripherals,West,Meena,10,2514,25140
+TXN1332,01-10-2024,Laptop,Electronics,South,Meena,2,54765,109530
+TXN1333,06-07-2024,Monitor,Peripherals,West,Ananya,6,16185,97110
+TXN1334,18-10-2024,Tablet,Electronics,East,Ravi,6,30266,181596
+TXN1335,16-07-2024,Mouse,Peripherals,North,Priya,9,45,405
+TXN1336,19-02-2024,Monitor,Peripherals,East,Suresh,6,19255,115530
+TXN1337,14-03-2024,Tablet,Electronics,West,Ananya,10,30085,300850
+TXN1338,24-01-2024,Laptop,Electronics,East,Arjun,3,55922,167766
+TXN1339,22-09-2024,Mouse,Peripherals,South,Suresh,3,1383,4149
+TXN1340,09-11-2024,Keyboard,Accessories,East,Suresh,3,2109,6327
+TXN1341,16-09-2024,Mouse,Peripherals,West,Ananya,10,127,1270
+TXN1342,07-07-2024,Keyboard,Accessories,East,Ananya,2,2206,4412
+TXN1343,01-11-2024,Mouse,Peripherals,South,Ananya,5,2861,14305
+TXN1344,25-10-2024,Mouse,Peripherals,West,Priya,3,1047,3141
+TXN1345,14-12-2024,Tablet,Electronics,North,Karthik,1,30345,30345
+TXN1346,10-01-2024,Mouse,Peripherals,South,Divya,6,615,3690
+TXN1347,19-12-2024,Tablet,Electronics,West,Ananya,7,30055,210385
+TXN1348,27-12-2024,Headphones,Accessories,East,Arjun,9,3349,30141
+TXN1349,26-09-2024,Monitor,Peripherals,South,Arjun,6,19918,119508
+TXN1350,29-09-2024,Keyboard,Accessories,East,Arjun,9,1951,17559
+TXN1351,08-04-2024,Tablet,Electronics,East,Karthik,5,30285,151425
+TXN1352,01-06-2024,Smartwatch,Accessories,West,Suresh,4,12827,51308
+TXN1353,02-09-2024,Keyboard,Accessories,East,Meena,9,4324,38916
+TXN1354,03-03-2024,Monitor,Peripherals,East,Priya,7,19352,135464
+TXN1355,28-05-2024,Laptop,Electronics,North,Suresh,5,56912,284560
+TXN1356,14-08-2024,Smartwatch,Accessories,South,Meena,8,10876,87008
+TXN1357,14-10-2024,Smartwatch,Accessories,South,Karthik,3,10447,31341
+TXN1358,26-01-2024,Tablet,Electronics,North,Divya,4,28215,112860
+TXN1359,18-06-2024,Mouse,Peripherals,South,Ananya,2,1690,3380
+TXN1360,08-10-2024,Headphones,Accessories,West,Arjun,7,5174,36218
+TXN1361,29-11-2024,Tablet,Electronics,East,Ananya,5,29315,146575
+TXN1362,15-02-2024,Tablet,Electronics,North,Priya,9,31025,279225
+TXN1363,01-08-2024,Headphones,Accessories,West,Arjun,1,5925,5925
+TXN1364,05-04-2024,Smartwatch,Accessories,East,Ravi,1,10037,10037
+TXN1365,20-06-2024,Smartwatch,Accessories,West,Priya,8,12626,101008
+TXN1366,15-09-2024,Mouse,Peripherals,North,Suresh,5,-311,-1555
+TXN1367,24-03-2024,Mouse,Peripherals,South,Ananya,5,1843,9215
+TXN1368,21-06-2024,Smartwatch,Accessories,South,Priya,10,12762,127620
+TXN1369,08-11-2024,Monitor,Peripherals,East,Ravi,7,18110,126770
+TXN1370,24-07-2024,Mobile Phone,Electronics,West,Suresh,3,20575,61725
+TXN1371,07-05-2024,Laptop,Electronics,South,Arjun,5,54571,272855
+TXN1372,16-05-2024,Keyboard,Accessories,North,Meena,5,2885,14425
+TXN1373,30-11-2024,Keyboard,Accessories,North,Arjun,4,754,3016
+TXN1374,06-06-2024,Headphones,Accessories,East,Ravi,7,5310,37170
+TXN1375,23-11-2024,Smartwatch,Accessories,South,Karthik,6,12517,75102
+TXN1376,09-03-2024,Mouse,Peripherals,East,Divya,3,763,2289
+TXN1377,25-12-2024,Mouse,Peripherals,South,Karthik,9,2184,19656
+TXN1378,14-12-2024,Mobile Phone,Electronics,East,Ravi,9,21829,196461
+TXN1379,15-10-2024,Mobile Phone,Electronics,South,Priya,1,23394,23394
+TXN1380,25-03-2024,Keyboard,Accessories,North,Karthik,9,2309,20781
+TXN1381,25-10-2024,Mouse,Peripherals,West,Ananya,2,2581,5162
+TXN1382,20-08-2024,Headphones,Accessories,West,Ananya,9,4201,37809
+TXN1383,13-10-2024,Mouse,Peripherals,North,Divya,5,1862,9310
+TXN1384,10-05-2024,Laptop,Electronics,North,Ananya,4,55368,221472
+TXN1385,04-08-2024,Keyboard,Accessories,North,Ravi,2,2716,5432
+TXN1386,29-08-2024,Laptop,Electronics,South,Priya,5,54674,273370
+TXN1387,24-11-2024,Monitor,Peripherals,West,Arjun,6,19650,117900
+TXN1388,12-07-2024,Monitor,Peripherals,South,Suresh,2,18796,37592
+TXN1389,01-03-2024,Headphones,Accessories,South,Karthik,9,4109,36981
+TXN1390,02-01-2024,Laptop,Electronics,West,Divya,5,54896,274480
+TXN1391,27-04-2024,Tablet,Electronics,South,Meena,8,29417,235336
+TXN1392,06-04-2024,Mobile Phone,Electronics,West,Ananya,1,23315,23315
+TXN1393,03-05-2024,Tablet,Electronics,North,Arjun,2,28413,56826
+TXN1394,02-11-2024,Laptop,Electronics,North,Divya,4,56033,224132
+TXN1395,12-08-2024,Tablet,Electronics,North,Priya,9,28889,260001
+TXN1396,14-09-2024,Smartwatch,Accessories,East,Suresh,4,13341,53364
+TXN1397,01-05-2024,Smartwatch,Accessories,South,Divya,3,12704,38112
+TXN1398,02-06-2024,Smartwatch,Accessories,South,Divya,1,12280,12280
+TXN1399,11-10-2024,Mouse,Peripherals,East,Divya,1,2882,2882
+TXN1400,25-09-2024,Keyboard,Accessories,South,Meena,7,2172,15204
+TXN1401,11-07-2024,Headphones,Accessories,South,Karthik,9,4439,39951
+TXN1402,02-06-2024,Headphones,Accessories,North,Divya,8,6246,49968
+TXN1403,01-08-2024,Headphones,Accessories,East,Karthik,7,3494,24458
+TXN1404,18-06-2024,Mobile Phone,Electronics,East,Ravi,8,23469,187752
+TXN1405,01-10-2024,Tablet,Electronics,West,Ananya,1,29099,29099
+TXN1406,07-02-2024,Tablet,Electronics,South,Arjun,10,30966,309660
+TXN1407,16-04-2024,Keyboard,Accessories,North,Karthik,5,4419,22095
+TXN1408,07-04-2024,Mobile Phone,Electronics,South,Karthik,8,23745,189960
+TXN1409,22-07-2024,Tablet,Electronics,East,Divya,9,29317,263853
+TXN1410,26-08-2024,Keyboard,Accessories,East,Arjun,5,1571,7855
+TXN1411,26-08-2024,Mobile Phone,Electronics,East,Karthik,8,23119,184952
+TXN1412,08-07-2024,Keyboard,Accessories,South,Priya,7,687,4809
+TXN1413,09-01-2024,Smartwatch,Accessories,West,Meena,9,13828,124452
+TXN1414,19-03-2024,Tablet,Electronics,West,Karthik,6,28942,173652
+TXN1415,12-09-2024,Keyboard,Accessories,West,Arjun,5,3626,18130
+TXN1416,23-08-2024,Headphones,Accessories,South,Arjun,6,3193,19158
+TXN1417,04-04-2024,Laptop,Electronics,North,Ananya,9,53138,478242
+TXN1418,04-01-2024,Monitor,Peripherals,South,Ravi,3,19451,58353
+TXN1419,28-12-2024,Headphones,Accessories,West,Suresh,1,3395,3395
+TXN1420,31-01-2024,Mouse,Peripherals,North,Divya,8,-1036,-8288
+TXN1421,07-01-2024,Laptop,Electronics,East,Meena,9,55958,503622
+TXN1422,09-01-2024,Monitor,Peripherals,North,Priya,3,16438,49314
+TXN1423,03-05-2024,Tablet,Electronics,East,Suresh,10,30156,301560
+TXN1424,16-05-2024,Monitor,Peripherals,West,Arjun,2,17528,35056
+TXN1425,16-10-2024,Tablet,Electronics,North,Ananya,4,29228,116912
+TXN1426,17-02-2024,Monitor,Peripherals,West,Ananya,7,17544,122808
+TXN1427,22-11-2024,Laptop,Electronics,West,Divya,3,53338,160014
+TXN1428,26-11-2024,Keyboard,Accessories,North,Ananya,10,4014,40140
+TXN1429,27-04-2024,Tablet,Electronics,East,Ananya,10,29947,299470
+TXN1430,08-02-2024,Smartwatch,Accessories,North,Priya,9,12308,110772
+TXN1431,10-06-2024,Laptop,Electronics,South,Divya,4,55404,221616
+TXN1432,09-02-2024,Smartwatch,Accessories,South,Divya,3,12309,36927
+TXN1433,12-12-2024,Keyboard,Accessories,South,Ravi,7,3594,25158
+TXN1434,13-09-2024,Keyboard,Accessories,West,Karthik,1,900,900
+TXN1435,08-02-2024,Keyboard,Accessories,West,Suresh,10,3649,36490
+TXN1436,16-01-2024,Smartwatch,Accessories,South,Suresh,8,12009,96072
+TXN1437,10-10-2024,Monitor,Peripherals,West,Ravi,7,16760,117320
+TXN1438,12-11-2024,Smartwatch,Accessories,North,Ravi,4,12920,51680
+TXN1439,17-05-2024,Headphones,Accessories,South,Divya,7,5415,37905
+TXN1440,11-06-2024,Keyboard,Accessories,North,Meena,2,874,1748
+TXN1441,15-08-2024,Keyboard,Accessories,South,Ravi,5,918,4590
+TXN1442,05-04-2024,Monitor,Peripherals,West,Ravi,8,18281,146248
+TXN1443,14-01-2024,Mobile Phone,Electronics,North,Suresh,6,22270,133620
+TXN1444,16-07-2024,Laptop,Electronics,West,Ravi,5,54694,273470
+TXN1445,13-10-2024,Tablet,Electronics,South,Divya,10,30134,301340
+TXN1446,27-03-2024,Headphones,Accessories,East,Arjun,5,3733,18665
+TXN1447,15-03-2024,Mobile Phone,Electronics,East,Divya,3,21780,65340
+TXN1448,02-06-2024,Mouse,Peripherals,East,Karthik,2,379,758
+TXN1449,16-11-2024,Mouse,Peripherals,South,Arjun,10,1425,14250
+TXN1450,24-02-2024,Headphones,Accessories,West,Suresh,5,2527,12635
+TXN1451,13-11-2024,Monitor,Peripherals,East,Divya,6,17803,106818
+TXN1452,29-11-2024,Headphones,Accessories,South,Arjun,5,3813,19065
+TXN1453,09-06-2024,Headphones,Accessories,East,Meena,7,6467,45269
+TXN1454,21-12-2024,Mouse,Peripherals,South,Suresh,10,2102,21020
+TXN1455,11-07-2024,Smartwatch,Accessories,North,Karthik,7,11495,80465
+TXN1456,30-10-2024,Headphones,Accessories,West,Karthik,9,2610,23490
+TXN1457,12-08-2024,Smartwatch,Accessories,West,Arjun,2,13354,26708
+TXN1458,12-03-2024,Smartwatch,Accessories,South,Divya,4,11034,44136
+TXN1459,12-07-2024,Mobile Phone,Electronics,West,Divya,8,22449,179592
+TXN1460,30-09-2024,Monitor,Peripherals,East,Ravi,9,16150,145350
+TXN1461,25-02-2024,Tablet,Electronics,North,Divya,6,28681,172086
+TXN1462,18-06-2024,Monitor,Peripherals,North,Meena,2,16043,32086
+TXN1463,23-04-2024,Tablet,Electronics,West,Arjun,8,29532,236256
+TXN1464,13-12-2024,Headphones,Accessories,West,Ravi,6,2600,15600
+TXN1465,31-05-2024,Monitor,Peripherals,South,Suresh,2,16475,32950
+TXN1466,08-06-2024,Keyboard,Accessories,South,Arjun,8,3712,29696
+TXN1467,27-06-2024,Mouse,Peripherals,West,Suresh,2,694,1388
+TXN1468,04-02-2024,Smartwatch,Accessories,North,Ananya,1,13318,13318
+TXN1469,24-06-2024,Mobile Phone,Electronics,South,Priya,3,23808,71424
+TXN1470,09-10-2024,Headphones,Accessories,West,Arjun,6,4793,28758
+TXN1471,28-04-2024,Monitor,Peripherals,West,Divya,3,16763,50289
+TXN1472,15-01-2024,Tablet,Electronics,West,Divya,8,30425,243400
+TXN1473,03-01-2024,Tablet,Electronics,North,Ravi,4,29140,116560
+TXN1474,01-10-2024,Headphones,Accessories,South,Arjun,6,3835,23010
+TXN1475,28-02-2024,Smartwatch,Accessories,East,Divya,8,12161,97288
+TXN1476,08-11-2024,Monitor,Peripherals,East,Suresh,10,16467,164670
+TXN1477,22-08-2024,Headphones,Accessories,North,Priya,5,6262,31310
+TXN1478,09-06-2024,Mobile Phone,Electronics,North,Priya,4,21250,85000
+TXN1479,10-07-2024,Headphones,Accessories,West,Priya,9,4091,36819
+TXN1480,21-10-2024,Monitor,Peripherals,West,Priya,7,16760,117320
+TXN1481,11-10-2024,Headphones,Accessories,South,Priya,8,3683,29464
+TXN1482,10-06-2024,Mouse,Peripherals,East,Ananya,10,-881,-8810
+TXN1483,05-09-2024,Headphones,Accessories,West,Arjun,4,5839,23356
+TXN1484,28-07-2024,Mouse,Peripherals,West,Arjun,7,1808,12656
+TXN1485,26-03-2024,Mobile Phone,Electronics,South,Meena,10,20126,201260
+TXN1486,17-01-2024,Smartwatch,Accessories,East,Priya,4,12202,48808
+TXN1487,22-08-2024,Mouse,Peripherals,North,Ravi,9,992,8928
+TXN1488,17-05-2024,Keyboard,Accessories,North,Arjun,9,3869,34821
+TXN1489,06-10-2024,Tablet,Electronics,South,Meena,7,28419,198933
+TXN1490,17-01-2024,Mouse,Peripherals,North,Arjun,5,327,1635
+TXN1491,01-03-2024,Tablet,Electronics,East,Divya,4,31320,125280
+TXN1492,25-03-2024,Headphones,Accessories,South,Ananya,4,5832,23328
+TXN1493,18-10-2024,Keyboard,Accessories,South,Suresh,9,1651,14859
+TXN1494,26-12-2024,Smartwatch,Accessories,East,Ravi,5,12345,61725
+TXN1495,10-03-2024,Monitor,Peripherals,South,Priya,1,17135,17135
+TXN1496,07-05-2024,Headphones,Accessories,South,Divya,6,5893,35358
+TXN1497,07-09-2024,Headphones,Accessories,East,Divya,10,5090,50900
+TXN1498,11-07-2024,Mouse,Peripherals,North,Divya,2,1495,2990
+TXN1499,20-09-2024,Smartwatch,Accessories,West,Suresh,6,11862,71172
+TXN1500,24-10-2024,Laptop,Electronics,West,Suresh,2,55993,111986
+TXN1501,02-02-2024,Monitor,Peripherals,West,Karthik,4,19965,79860
+TXN1502,10-09-2024,Smartwatch,Accessories,East,Suresh,6,13392,80352
+TXN1503,07-10-2024,Headphones,Accessories,West,Suresh,10,5991,59910
+TXN1504,15-12-2024,Laptop,Electronics,West,Ananya,1,53407,53407
+TXN1505,04-03-2024,Headphones,Accessories,North,Divya,8,4369,34952
+TXN1506,13-04-2024,Headphones,Accessories,East,Ravi,5,3151,15755
+TXN1507,01-12-2024,Keyboard,Accessories,East,Priya,5,837,4185
+TXN1508,27-01-2024,Monitor,Peripherals,South,Divya,5,18973,94865
+TXN1509,01-12-2024,Mobile Phone,Electronics,South,Arjun,2,20004,40008
+TXN1510,09-02-2024,Headphones,Accessories,West,Ananya,10,3426,34260
+TXN1511,05-01-2024,Keyboard,Accessories,West,Priya,2,4023,8046
+TXN1512,01-09-2024,Mobile Phone,Electronics,North,Ravi,4,21569,86276
+TXN1513,22-02-2024,Keyboard,Accessories,East,Priya,6,4108,24648
+TXN1514,14-07-2024,Headphones,Accessories,North,Priya,3,2780,8340
+TXN1515,13-08-2024,Keyboard,Accessories,South,Divya,4,3072,12288
+TXN1516,11-11-2024,Mouse,Peripherals,North,Priya,4,-745,-2980
+TXN1517,04-03-2024,Monitor,Peripherals,West,Suresh,6,19945,119670
+TXN1518,12-03-2024,Tablet,Electronics,North,Karthik,5,30640,153200
+TXN1519,10-10-2024,Smartwatch,Accessories,East,Karthik,1,13472,13472
+TXN1520,22-09-2024,Tablet,Electronics,North,Karthik,7,29210,204470
+TXN1521,10-09-2024,Monitor,Peripherals,West,Ravi,2,16987,33974
+TXN1522,27-09-2024,Laptop,Electronics,East,Priya,6,56825,340950
+TXN1523,17-07-2024,Monitor,Peripherals,South,Arjun,6,18237,109422
+TXN1524,07-02-2024,Laptop,Electronics,North,Meena,10,53276,532760
+TXN1525,20-04-2024,Laptop,Electronics,West,Meena,1,56885,56885
+TXN1526,17-11-2024,Monitor,Peripherals,West,Ravi,7,18874,132118
+TXN1527,23-11-2024,Headphones,Accessories,East,Ravi,5,2842,14210
+TXN1528,18-09-2024,Tablet,Electronics,East,Divya,3,30197,90591
+TXN1529,27-10-2024,Mobile Phone,Electronics,West,Karthik,5,22861,114305
+TXN1530,30-01-2024,Tablet,Electronics,West,Ravi,2,31787,63574
+TXN1531,20-08-2024,Laptop,Electronics,South,Ravi,5,55728,278640
+TXN1532,07-01-2024,Headphones,Accessories,West,Suresh,1,3171,3171
+TXN1533,24-09-2024,Smartwatch,Accessories,South,Meena,3,11523,34569
+TXN1534,01-03-2024,Laptop,Electronics,West,Meena,6,56305,337830
+TXN1535,25-09-2024,Mobile Phone,Electronics,North,Arjun,5,22917,114585
+TXN1536,21-08-2024,Keyboard,Accessories,South,Suresh,1,2546,2546
+TXN1537,21-03-2024,Smartwatch,Accessories,North,Karthik,2,13662,27324
+TXN1538,17-09-2024,Laptop,Electronics,North,Karthik,1,56517,56517
+TXN1539,24-01-2024,Mouse,Peripherals,South,Priya,6,468,2808
+TXN1540,19-01-2024,Monitor,Peripherals,South,Divya,4,17318,69272
+TXN1541,12-06-2024,Smartwatch,Accessories,East,Ravi,2,12341,24682
+TXN1542,14-09-2024,Laptop,Electronics,North,Divya,3,53914,161742
+TXN1543,05-02-2024,Mouse,Peripherals,East,Suresh,5,2068,10340
+TXN1544,14-02-2024,Mouse,Peripherals,South,Meena,1,411,411
+TXN1545,15-10-2024,Smartwatch,Accessories,West,Suresh,10,10993,109930
+TXN1546,29-10-2024,Mouse,Peripherals,South,Priya,4,1900,7600
+TXN1547,04-01-2024,Monitor,Peripherals,East,Ananya,1,16954,16954
+TXN1548,20-06-2024,Laptop,Electronics,East,Ravi,7,56477,395339
+TXN1549,15-04-2024,Tablet,Electronics,North,Priya,7,30015,210105
+TXN1550,30-12-2024,Smartwatch,Accessories,South,Divya,2,10179,20358
+TXN1551,24-12-2024,Keyboard,Accessories,North,Ravi,8,4491,35928
+TXN1552,15-09-2024,Headphones,Accessories,North,Divya,7,2806,19642
+TXN1553,05-12-2024,Headphones,Accessories,East,Suresh,4,3694,14776
+TXN1554,20-07-2024,Keyboard,Accessories,East,Karthik,6,2354,14124
+TXN1555,08-02-2024,Tablet,Electronics,North,Priya,3,31194,93582
+TXN1556,24-02-2024,Headphones,Accessories,East,Divya,8,4408,35264
+TXN1557,02-03-2024,Keyboard,Accessories,East,Arjun,4,2351,9404
+TXN1558,15-05-2024,Mobile Phone,Electronics,East,Ananya,2,20645,41290
+TXN1559,20-04-2024,Keyboard,Accessories,South,Suresh,3,873,2619
+TXN1560,21-07-2024,Laptop,Electronics,South,Ananya,5,54065,270325
+TXN1561,26-07-2024,Mouse,Peripherals,South,Ravi,9,1964,17676
+TXN1562,24-08-2024,Mobile Phone,Electronics,North,Ananya,3,20497,61491
+TXN1563,23-04-2024,Headphones,Accessories,West,Suresh,4,5873,23492
+TXN1564,17-12-2024,Mobile Phone,Electronics,East,Ravi,10,22400,224000
+TXN1565,12-01-2024,Mobile Phone,Electronics,West,Priya,4,23696,94784
+TXN1566,17-02-2024,Keyboard,Accessories,West,Ananya,2,674,1348
+TXN1567,27-03-2024,Monitor,Peripherals,North,Divya,7,18032,126224
+TXN1568,15-12-2024,Monitor,Peripherals,South,Priya,3,17449,52347
+TXN1569,20-05-2024,Smartwatch,Accessories,South,Ananya,8,13618,108944
+TXN1570,10-11-2024,Tablet,Electronics,West,Arjun,5,30043,150215
+TXN1571,01-02-2024,Mobile Phone,Electronics,South,Divya,5,21568,107840
+TXN1572,12-04-2024,Tablet,Electronics,North,Divya,9,31255,281295
+TXN1573,02-07-2024,Mouse,Peripherals,West,Suresh,9,2100,18900
+TXN1574,16-10-2024,Keyboard,Accessories,South,Ananya,7,1607,11249
+TXN1575,12-06-2024,Tablet,Electronics,East,Ananya,1,31669,31669
+TXN1576,29-08-2024,Keyboard,Accessories,South,Ravi,10,1453,14530
+TXN1577,06-05-2024,Tablet,Electronics,North,Karthik,5,30185,150925
+TXN1578,21-10-2024,Monitor,Peripherals,South,Priya,6,19830,118980
+TXN1579,01-05-2024,Keyboard,Accessories,North,Suresh,6,4243,25458
+TXN1580,17-10-2024,Headphones,Accessories,South,Arjun,10,6384,63840
+TXN1581,04-10-2024,Smartwatch,Accessories,North,Ravi,3,12008,36024
+TXN1582,29-01-2024,Tablet,Electronics,North,Arjun,10,28896,288960
+TXN1583,01-01-2024,Keyboard,Accessories,South,Suresh,10,1325,13250
+TXN1584,31-03-2024,Keyboard,Accessories,South,Priya,1,589,589
+TXN1585,26-02-2024,Keyboard,Accessories,West,Ravi,2,2030,4060
+TXN1586,21-06-2024,Smartwatch,Accessories,South,Divya,6,10558,63348
+TXN1587,23-11-2024,Mouse,Peripherals,East,Karthik,6,-387,-2322
+TXN1588,06-12-2024,Headphones,Accessories,East,Priya,7,3756,26292
+TXN1589,31-03-2024,Laptop,Electronics,North,Priya,10,54603,546030
+TXN1590,04-11-2024,Keyboard,Accessories,North,Arjun,10,1404,14040
+TXN1591,13-03-2024,Keyboard,Accessories,East,Suresh,2,1474,2948
+TXN1592,26-03-2024,Mobile Phone,Electronics,North,Meena,6,21829,130974
+TXN1593,17-04-2024,Tablet,Electronics,East,Ravi,2,29435,58870
+TXN1594,01-01-2024,Laptop,Electronics,West,Priya,7,54794,383558
+TXN1595,30-07-2024,Mouse,Peripherals,West,Ravi,7,338,2366
+TXN1596,02-09-2024,Tablet,Electronics,North,Ananya,3,29848,89544
+TXN1597,30-05-2024,Laptop,Electronics,North,Ravi,6,54069,324414
+TXN1598,24-06-2024,Headphones,Accessories,North,Ravi,7,3159,22113
+TXN1599,22-06-2024,Mouse,Peripherals,South,Divya,1,666,666
+TXN1600,21-03-2024,Laptop,Electronics,South,Karthik,2,54356,108712
+TXN1601,28-07-2024,Smartwatch,Accessories,South,Ravi,5,11218,56090
+TXN1602,26-01-2024,Monitor,Peripherals,West,Priya,10,18251,182510
+TXN1603,28-01-2024,Keyboard,Accessories,North,Meena,1,2251,2251
+TXN1604,04-12-2024,Mouse,Peripherals,North,Karthik,4,-703,-2812
+TXN1605,28-03-2024,Smartwatch,Accessories,North,Meena,2,11939,23878
+TXN1606,22-07-2024,Mouse,Peripherals,East,Ravi,8,2565,20520
+TXN1607,24-11-2024,Monitor,Peripherals,West,Suresh,3,17519,52557
+TXN1608,05-04-2024,Mouse,Peripherals,West,Arjun,1,-22,-22
+TXN1609,14-05-2024,Tablet,Electronics,North,Priya,5,30311,151555
+TXN1610,22-12-2024,Mobile Phone,Electronics,East,Divya,2,22736,45472
+TXN1611,28-10-2024,Tablet,Electronics,West,Divya,9,28249,254241
+TXN1612,01-10-2024,Mouse,Peripherals,South,Arjun,10,2511,25110
+TXN1613,02-06-2024,Mobile Phone,Electronics,North,Priya,7,23697,165879
+TXN1614,02-03-2024,Mouse,Peripherals,South,Karthik,3,2787,8361
+TXN1615,08-04-2024,Headphones,Accessories,North,Divya,1,4234,4234
+TXN1616,13-04-2024,Headphones,Accessories,East,Ravi,10,3556,35560
+TXN1617,14-02-2024,Monitor,Peripherals,East,Meena,9,17627,158643
+TXN1618,23-09-2024,Mouse,Peripherals,West,Ravi,1,2121,2121
+TXN1619,31-07-2024,Headphones,Accessories,North,Ravi,3,4820,14460
+TXN1620,15-10-2024,Mobile Phone,Electronics,East,Divya,5,23553,117765
+TXN1621,15-05-2024,Monitor,Peripherals,West,Ananya,8,18343,146744
+TXN1622,29-03-2024,Smartwatch,Accessories,West,Ananya,7,10589,74123
+TXN1623,21-07-2024,Keyboard,Accessories,West,Meena,4,701,2804
+TXN1624,09-07-2024,Laptop,Electronics,East,Meena,6,56348,338088
+TXN1625,23-05-2024,Mouse,Peripherals,South,Priya,2,2883,5766
+TXN1626,02-06-2024,Mouse,Peripherals,West,Ravi,6,3,18
+TXN1627,06-04-2024,Mouse,Peripherals,West,Arjun,4,2641,10564
+TXN1628,21-09-2024,Keyboard,Accessories,South,Ravi,1,2610,2610
+TXN1629,08-06-2024,Monitor,Peripherals,North,Priya,3,19196,57588
+TXN1630,08-04-2024,Tablet,Electronics,North,Arjun,1,29021,29021
+TXN1631,26-01-2024,Keyboard,Accessories,East,Arjun,4,1622,6488
+TXN1632,15-09-2024,Monitor,Peripherals,North,Karthik,2,18790,37580
+TXN1633,09-07-2024,Mouse,Peripherals,South,Arjun,10,727,7270
+TXN1634,27-10-2024,Keyboard,Accessories,East,Ravi,6,1169,7014
+TXN1635,25-05-2024,Laptop,Electronics,South,Karthik,7,53203,372421
+TXN1636,23-04-2024,Tablet,Electronics,West,Ananya,4,29102,116408
+TXN1637,15-12-2024,Laptop,Electronics,South,Priya,8,56733,453864
+TXN1638,03-11-2024,Laptop,Electronics,East,Meena,4,54033,216132
+TXN1639,04-08-2024,Monitor,Peripherals,East,Karthik,6,17880,107280
+TXN1640,26-08-2024,Smartwatch,Accessories,West,Ravi,9,13376,120384
+TXN1641,04-01-2024,Keyboard,Accessories,East,Meena,9,3151,28359
+TXN1642,16-12-2024,Mobile Phone,Electronics,East,Meena,8,20261,162088
+TXN1643,23-11-2024,Keyboard,Accessories,East,Karthik,5,1569,7845
+TXN1644,17-03-2024,Tablet,Electronics,West,Suresh,1,31299,31299
+TXN1645,14-12-2024,Headphones,Accessories,West,Meena,1,5184,5184
+TXN1646,12-05-2024,Monitor,Peripherals,North,Karthik,7,17590,123130
+TXN1647,24-06-2024,Tablet,Electronics,West,Suresh,9,30614,275526
+TXN1648,16-09-2024,Smartwatch,Accessories,South,Meena,3,13443,40329
+TXN1649,19-02-2024,Mouse,Peripherals,East,Priya,3,1934,5802
+TXN1650,14-12-2024,Keyboard,Accessories,East,Karthik,2,1410,2820
+TXN1651,06-06-2024,Monitor,Peripherals,East,Meena,6,17522,105132
+TXN1652,25-08-2024,Mobile Phone,Electronics,North,Arjun,8,20219,161752
+TXN1653,09-04-2024,Mobile Phone,Electronics,East,Divya,7,22170,155190
+TXN1654,28-01-2024,Headphones,Accessories,East,Divya,3,3320,9960
+TXN1655,18-10-2024,Mouse,Peripherals,South,Ravi,3,195,585
+TXN1656,06-09-2024,Keyboard,Accessories,North,Ananya,3,1783,5349
+TXN1657,19-08-2024,Smartwatch,Accessories,South,Priya,4,13117,52468
+TXN1658,07-09-2024,Mobile Phone,Electronics,West,Divya,3,22516,67548
+TXN1659,25-07-2024,Monitor,Peripherals,North,Ananya,8,17570,140560
+TXN1660,30-09-2024,Tablet,Electronics,North,Suresh,6,31891,191346
+TXN1661,28-09-2024,Tablet,Electronics,North,Karthik,1,30771,30771
+TXN1662,25-04-2024,Keyboard,Accessories,North,Divya,5,1028,5140
+TXN1663,14-09-2024,Smartwatch,Accessories,North,Meena,3,10267,30801
+TXN1664,28-05-2024,Mouse,Peripherals,East,Divya,9,1342,12078
+TXN1665,17-12-2024,Headphones,Accessories,West,Suresh,6,6192,37152
+TXN1666,06-04-2024,Headphones,Accessories,South,Karthik,7,2578,18046
+TXN1667,08-03-2024,Tablet,Electronics,South,Ravi,1,30415,30415
+TXN1668,06-07-2024,Laptop,Electronics,East,Ananya,7,56590,396130
+TXN1669,31-10-2024,Laptop,Electronics,North,Ananya,2,55677,111354
+TXN1670,19-12-2024,Mobile Phone,Electronics,West,Ravi,7,21819,152733
+TXN1671,07-10-2024,Smartwatch,Accessories,South,Karthik,8,12874,102992
+TXN1672,21-12-2024,Laptop,Electronics,North,Meena,5,54723,273615
+TXN1673,14-11-2024,Headphones,Accessories,North,Ravi,7,5902,41314
+TXN1674,24-05-2024,Mobile Phone,Electronics,South,Karthik,2,22038,44076
+TXN1675,14-05-2024,Tablet,Electronics,West,Meena,6,30881,185286
+TXN1676,23-03-2024,Laptop,Electronics,South,Arjun,9,55033,495297
+TXN1677,18-06-2024,Tablet,Electronics,North,Ravi,1,28052,28052
+TXN1678,20-10-2024,Mouse,Peripherals,North,Ravi,3,2788,8364
+TXN1679,21-02-2024,Smartwatch,Accessories,East,Meena,4,11870,47480
+TXN1680,25-08-2024,Laptop,Electronics,South,Ananya,2,56330,112660
+TXN1681,28-05-2024,Keyboard,Accessories,North,Ravi,6,2244,13464
+TXN1682,24-01-2024,Laptop,Electronics,South,Suresh,3,55717,167151
+TXN1683,02-07-2024,Mouse,Peripherals,North,Suresh,10,-2,-20
+TXN1684,24-06-2024,Headphones,Accessories,West,Arjun,2,4141,8282
+TXN1685,19-05-2024,Monitor,Peripherals,West,Priya,8,19276,154208
+TXN1686,27-02-2024,Headphones,Accessories,South,Ravi,1,6360,6360
+TXN1687,01-08-2024,Mouse,Peripherals,West,Priya,10,1678,16780
+TXN1688,08-11-2024,Monitor,Peripherals,North,Priya,6,18504,111024
+TXN1689,04-09-2024,Mouse,Peripherals,West,Arjun,2,2535,5070
+TXN1690,24-01-2024,Mobile Phone,Electronics,East,Ananya,5,22682,113410
+TXN1691,26-12-2024,Tablet,Electronics,North,Divya,6,30126,180756
+TXN1692,04-12-2024,Tablet,Electronics,West,Priya,8,29416,235328
+TXN1693,12-10-2024,Laptop,Electronics,South,Arjun,1,55635,55635
+TXN1694,10-09-2024,Headphones,Accessories,West,Suresh,2,5577,11154
+TXN1695,03-05-2024,Keyboard,Accessories,South,Divya,5,706,3530
+TXN1696,25-07-2024,Tablet,Electronics,West,Arjun,2,29880,59760
+TXN1697,15-02-2024,Mouse,Peripherals,North,Arjun,8,194,1552
+TXN1698,30-11-2024,Laptop,Electronics,West,Ananya,2,54652,109304
+TXN1699,12-10-2024,Laptop,Electronics,East,Karthik,2,56243,112486
+TXN1700,01-12-2024,Mouse,Peripherals,North,Karthik,6,388,2328
+TXN1701,20-08-2024,Keyboard,Accessories,West,Suresh,9,3643,32787
+TXN1702,19-08-2024,Mobile Phone,Electronics,South,Ananya,2,23110,46220
+TXN1703,23-06-2024,Keyboard,Accessories,East,Ravi,5,2743,13715
+TXN1704,24-01-2024,Headphones,Accessories,West,Ravi,8,3075,24600
+TXN1705,10-05-2024,Tablet,Electronics,West,Karthik,4,28494,113976
+TXN1706,22-08-2024,Tablet,Electronics,West,Ananya,6,28441,170646
+TXN1707,20-11-2024,Mobile Phone,Electronics,South,Arjun,8,21873,174984
+TXN1708,03-01-2024,Laptop,Electronics,West,Arjun,9,56831,511479
+TXN1709,17-09-2024,Headphones,Accessories,South,Ravi,10,3211,32110
+TXN1710,17-07-2024,Keyboard,Accessories,West,Divya,9,4110,36990
+TXN1711,07-11-2024,Tablet,Electronics,East,Meena,5,29629,148145
+TXN1712,19-08-2024,Headphones,Accessories,East,Suresh,3,4190,12570
+TXN1713,30-12-2024,Tablet,Electronics,East,Suresh,4,28858,115432
+TXN1714,10-12-2024,Headphones,Accessories,East,Ravi,3,4563,13689
+TXN1715,29-06-2024,Mouse,Peripherals,West,Meena,10,1237,12370
+TXN1716,04-08-2024,Laptop,Electronics,North,Divya,9,53436,480924
+TXN1717,15-03-2024,Laptop,Electronics,East,Priya,1,53818,53818
+TXN1718,26-05-2024,Smartwatch,Accessories,North,Meena,3,13438,40314
+TXN1719,14-04-2024,Laptop,Electronics,West,Ravi,6,56334,338004
+TXN1720,11-11-2024,Tablet,Electronics,South,Meena,9,29592,266328
+TXN1721,20-12-2024,Laptop,Electronics,West,Suresh,7,54587,382109
+TXN1722,09-10-2024,Laptop,Electronics,East,Karthik,1,56046,56046
+TXN1723,13-11-2024,Mouse,Peripherals,East,Karthik,4,2633,10532
+TXN1724,09-04-2024,Smartwatch,Accessories,North,Priya,8,10726,85808
+TXN1725,29-03-2024,Mobile Phone,Electronics,West,Meena,7,20166,141162
+TXN1726,11-10-2024,Smartwatch,Accessories,East,Ananya,3,10659,31977
+TXN1727,18-06-2024,Mouse,Peripherals,South,Suresh,3,-937,-2811
+TXN1728,01-11-2024,Laptop,Electronics,East,Arjun,10,56453,564530
+TXN1729,20-10-2024,Keyboard,Accessories,East,Karthik,2,3711,7422
+TXN1730,04-04-2024,Mobile Phone,Electronics,West,Divya,9,20652,185868
+TXN1731,17-02-2024,Keyboard,Accessories,South,Suresh,4,4118,16472
+TXN1732,18-06-2024,Keyboard,Accessories,West,Ananya,5,1394,6970
+TXN1733,28-02-2024,Keyboard,Accessories,South,Ananya,8,1484,11872
+TXN1734,15-12-2024,Keyboard,Accessories,North,Divya,7,4251,29757
+TXN1735,11-05-2024,Smartwatch,Accessories,East,Arjun,1,13732,13732
+TXN1736,06-09-2024,Laptop,Electronics,South,Suresh,5,56679,283395
+TXN1737,20-09-2024,Mobile Phone,Electronics,North,Ravi,2,20685,41370
+TXN1738,17-04-2024,Tablet,Electronics,North,Karthik,7,31422,219954
+TXN1739,02-10-2024,Monitor,Peripherals,South,Ananya,2,19059,38118
+TXN1740,23-08-2024,Keyboard,Accessories,North,Ananya,1,858,858
+TXN1741,01-04-2024,Smartwatch,Accessories,South,Meena,9,10288,92592
+TXN1742,27-07-2024,Monitor,Peripherals,West,Divya,8,18581,148648
+TXN1743,10-06-2024,Laptop,Electronics,North,Ananya,7,55757,390299
+TXN1744,24-11-2024,Mobile Phone,Electronics,North,Suresh,10,20186,201860
+TXN1745,14-09-2024,Mobile Phone,Electronics,East,Ravi,5,23223,116115
+TXN1746,24-05-2024,Mouse,Peripherals,North,Arjun,7,518,3626
+TXN1747,21-03-2024,Tablet,Electronics,West,Meena,3,31058,93174
+TXN1748,20-11-2024,Headphones,Accessories,East,Ananya,5,5274,26370
+TXN1749,10-10-2024,Headphones,Accessories,North,Divya,2,2671,5342
+TXN1750,02-10-2024,Mobile Phone,Electronics,East,Karthik,5,20860,104300
+TXN1751,30-07-2024,Headphones,Accessories,South,Meena,3,3253,9759
+TXN1752,09-04-2024,Mobile Phone,Electronics,North,Arjun,3,22748,68244
+TXN1753,26-11-2024,Mobile Phone,Electronics,North,Meena,5,22751,113755
+TXN1754,20-02-2024,Tablet,Electronics,East,Suresh,10,29995,299950
+TXN1755,06-03-2024,Tablet,Electronics,North,Karthik,2,29167,58334
+TXN1756,11-06-2024,Mouse,Peripherals,East,Priya,8,244,1952
+TXN1757,16-10-2024,Keyboard,Accessories,West,Priya,6,4426,26556
+TXN1758,03-01-2024,Keyboard,Accessories,South,Divya,4,3718,14872
+TXN1759,21-05-2024,Keyboard,Accessories,East,Arjun,3,3283,9849
+TXN1760,24-08-2024,Mouse,Peripherals,East,Arjun,6,2073,12438
+TXN1761,09-10-2024,Mobile Phone,Electronics,North,Meena,3,22644,67932
+TXN1762,12-03-2024,Tablet,Electronics,North,Ravi,5,31004,155020
+TXN1763,10-01-2024,Laptop,Electronics,West,Karthik,10,55371,553710
+TXN1764,19-01-2024,Smartwatch,Accessories,West,Priya,9,13661,122949
+TXN1765,06-07-2024,Monitor,Peripherals,East,Priya,4,19651,78604
+TXN1766,25-08-2024,Mobile Phone,Electronics,North,Karthik,7,21490,150430
+TXN1767,10-11-2024,Headphones,Accessories,West,Priya,9,3074,27666
+TXN1768,01-04-2024,Headphones,Accessories,East,Ananya,8,6346,50768
+TXN1769,22-04-2024,Mouse,Peripherals,East,Suresh,4,-843,-3372
+TXN1770,29-04-2024,Laptop,Electronics,East,Divya,4,55121,220484
+TXN1771,28-08-2024,Mouse,Peripherals,East,Ravi,1,-937,-937
+TXN1772,26-12-2024,Smartwatch,Accessories,South,Divya,5,12370,61850
+TXN1773,30-11-2024,Monitor,Peripherals,North,Meena,6,18407,110442
+TXN1774,11-07-2024,Tablet,Electronics,East,Suresh,9,29662,266958
+TXN1775,06-09-2024,Mouse,Peripherals,South,Arjun,10,-1073,-10730
+TXN1776,25-03-2024,Tablet,Electronics,East,Karthik,2,30107,60214
+TXN1777,17-03-2024,Headphones,Accessories,North,Karthik,3,3983,11949
+TXN1778,31-07-2024,Keyboard,Accessories,West,Arjun,2,2472,4944
+TXN1779,17-04-2024,Headphones,Accessories,South,Ananya,7,2591,18137
+TXN1780,06-03-2024,Headphones,Accessories,North,Priya,3,5078,15234
+TXN1781,29-01-2024,Headphones,Accessories,South,Divya,5,6278,31390
+TXN1782,02-11-2024,Laptop,Electronics,North,Karthik,5,56879,284395
+TXN1783,17-08-2024,Mouse,Peripherals,South,Divya,8,-402,-3216
+TXN1784,03-11-2024,Headphones,Accessories,South,Meena,10,5860,58600
+TXN1785,26-03-2024,Keyboard,Accessories,North,Karthik,8,2943,23544
+TXN1786,12-07-2024,Monitor,Peripherals,North,Karthik,3,16444,49332
+TXN1787,24-09-2024,Monitor,Peripherals,North,Priya,3,18480,55440
+TXN1788,31-08-2024,Laptop,Electronics,North,Ravi,9,55061,495549
+TXN1789,03-09-2024,Headphones,Accessories,North,Divya,10,4708,47080
+TXN1790,24-09-2024,Monitor,Peripherals,North,Divya,6,19583,117498
+TXN1791,27-04-2024,Mouse,Peripherals,North,Divya,7,335,2345
+TXN1792,09-03-2024,Smartwatch,Accessories,South,Ravi,8,13136,105088
+TXN1793,25-05-2024,Monitor,Peripherals,North,Ananya,5,16774,83870
+TXN1794,22-10-2024,Mobile Phone,Electronics,West,Karthik,9,20029,180261
+TXN1795,18-12-2024,Keyboard,Accessories,North,Priya,7,1983,13881
+TXN1796,06-08-2024,Smartwatch,Accessories,West,Suresh,5,13501,67505
+TXN1797,09-11-2024,Smartwatch,Accessories,South,Divya,7,13092,91644
+TXN1798,09-10-2024,Mouse,Peripherals,West,Meena,3,416,1248
+TXN1799,06-06-2024,Keyboard,Accessories,South,Ravi,7,3513,24591
+TXN1800,27-04-2024,Mouse,Peripherals,South,Divya,3,-690,-2070
+TXN1801,22-06-2024,Laptop,Electronics,North,Ravi,3,54593,163779
+TXN1802,15-03-2024,Mouse,Peripherals,North,Ravi,10,683,6830
+TXN1803,14-05-2024,Tablet,Electronics,North,Divya,6,28327,169962
+TXN1804,24-07-2024,Smartwatch,Accessories,South,Arjun,10,10235,102350
+TXN1805,12-08-2024,Laptop,Electronics,East,Karthik,4,56483,225932
+TXN1806,18-01-2024,Tablet,Electronics,North,Suresh,10,28694,286940
+TXN1807,02-05-2024,Laptop,Electronics,East,Divya,3,53355,160065
+TXN1808,29-06-2024,Monitor,Peripherals,South,Ananya,7,18400,128800
+TXN1809,26-12-2024,Mobile Phone,Electronics,East,Suresh,2,22251,44502
+TXN1810,26-06-2024,Smartwatch,Accessories,South,Arjun,4,12483,49932
+TXN1811,25-07-2024,Laptop,Electronics,West,Ravi,5,53716,268580
+TXN1812,13-10-2024,Mobile Phone,Electronics,East,Ravi,9,21205,190845
+TXN1813,19-09-2024,Smartwatch,Accessories,East,Arjun,9,13330,119970
+TXN1814,12-07-2024,Mouse,Peripherals,East,Arjun,4,2002,8008
+TXN1815,14-12-2024,Mouse,Peripherals,North,Arjun,10,2430,24300
+TXN1816,29-02-2024,Smartwatch,Accessories,South,Karthik,2,11567,23134
+TXN1817,10-06-2024,Monitor,Peripherals,North,Meena,6,18115,108690
+TXN1818,07-05-2024,Smartwatch,Accessories,East,Ravi,2,11634,23268
+TXN1819,10-10-2024,Headphones,Accessories,East,Karthik,8,3785,30280
+TXN1820,20-10-2024,Smartwatch,Accessories,South,Arjun,3,13879,41637
+TXN1821,12-04-2024,Tablet,Electronics,East,Karthik,4,31574,126296
+TXN1822,27-04-2024,Tablet,Electronics,East,Priya,4,31425,125700
+TXN1823,24-02-2024,Mobile Phone,Electronics,West,Ananya,2,22768,45536
+TXN1824,04-10-2024,Laptop,Electronics,East,Arjun,8,54520,436160
+TXN1825,21-10-2024,Smartwatch,Accessories,East,Divya,8,10749,85992
+TXN1826,23-04-2024,Headphones,Accessories,West,Arjun,1,4653,4653
+TXN1827,03-10-2024,Laptop,Electronics,West,Priya,9,54422,489798
+TXN1828,22-08-2024,Mobile Phone,Electronics,East,Ananya,9,21884,196956
+TXN1829,07-01-2024,Tablet,Electronics,North,Suresh,7,30379,212653
+TXN1830,04-07-2024,Smartwatch,Accessories,East,Karthik,3,12246,36738
+TXN1831,17-05-2024,Mouse,Peripherals,East,Priya,10,305,3050
+TXN1832,12-09-2024,Monitor,Peripherals,East,Suresh,4,17716,70864
+TXN1833,24-07-2024,Smartwatch,Accessories,South,Karthik,8,10736,85888
+TXN1834,21-02-2024,Smartwatch,Accessories,West,Divya,4,12274,49096
+TXN1835,10-04-2024,Headphones,Accessories,North,Priya,3,4437,13311
+TXN1836,03-08-2024,Mouse,Peripherals,East,Arjun,3,2558,7674
+TXN1837,02-06-2024,Smartwatch,Accessories,North,Divya,9,13516,121644
+TXN1838,20-02-2024,Headphones,Accessories,East,Arjun,1,3382,3382
+TXN1839,18-11-2024,Mobile Phone,Electronics,East,Meena,8,23049,184392
+TXN1840,03-07-2024,Keyboard,Accessories,East,Suresh,9,2783,25047
+TXN1841,11-01-2024,Monitor,Peripherals,South,Priya,2,17438,34876
+TXN1842,25-05-2024,Keyboard,Accessories,West,Arjun,6,3257,19542
+TXN1843,10-02-2024,Monitor,Peripherals,West,Priya,10,17173,171730
+TXN1844,26-03-2024,Keyboard,Accessories,West,Ravi,7,3085,21595
+TXN1845,10-02-2024,Headphones,Accessories,East,Suresh,6,3434,20604
+TXN1846,30-11-2024,Smartwatch,Accessories,West,Meena,5,12479,62395
+TXN1847,15-08-2024,Keyboard,Accessories,West,Divya,10,2633,26330
+TXN1848,26-03-2024,Headphones,Accessories,South,Meena,1,3012,3012
+TXN1849,24-12-2024,Mobile Phone,Electronics,West,Ravi,4,20683,82732
+TXN1850,18-02-2024,Mobile Phone,Electronics,North,Ananya,8,22246,177968
+TXN1851,22-07-2024,Mobile Phone,Electronics,South,Ravi,2,21075,42150
+TXN1852,01-12-2024,Monitor,Peripherals,South,Meena,5,16939,84695
+TXN1853,14-08-2024,Headphones,Accessories,South,Ananya,3,4657,13971
+TXN1854,18-01-2024,Keyboard,Accessories,West,Arjun,6,4039,24234
+TXN1855,03-10-2024,Smartwatch,Accessories,South,Priya,9,11822,106398
+TXN1856,29-10-2024,Mouse,Peripherals,East,Suresh,10,681,6810
+TXN1857,03-09-2024,Tablet,Electronics,East,Suresh,2,29809,59618
+TXN1858,30-07-2024,Smartwatch,Accessories,North,Ananya,3,11243,33729
+TXN1859,24-09-2024,Headphones,Accessories,West,Ananya,6,3674,22044
+TXN1860,18-12-2024,Mouse,Peripherals,North,Divya,8,127,1016
+TXN1861,29-05-2024,Tablet,Electronics,East,Karthik,1,30245,30245
+TXN1862,29-07-2024,Monitor,Peripherals,South,Divya,7,17023,119161
+TXN1863,12-07-2024,Tablet,Electronics,West,Karthik,5,28324,141620
+TXN1864,21-09-2024,Smartwatch,Accessories,East,Divya,5,12656,63280
+TXN1865,06-04-2024,Mobile Phone,Electronics,East,Ravi,3,20559,61677
+TXN1866,22-11-2024,Mouse,Peripherals,East,Arjun,10,754,7540
+TXN1867,06-04-2024,Keyboard,Accessories,North,Ananya,1,1123,1123
+TXN1868,05-04-2024,Mobile Phone,Electronics,South,Arjun,5,21102,105510
+TXN1869,05-01-2024,Tablet,Electronics,North,Arjun,2,28617,57234
+TXN1870,21-04-2024,Keyboard,Accessories,West,Suresh,7,1776,12432
+TXN1871,25-08-2024,Laptop,Electronics,South,Ananya,6,53328,319968
+TXN1872,16-05-2024,Monitor,Peripherals,West,Priya,2,18224,36448
+TXN1873,08-04-2024,Smartwatch,Accessories,North,Ravi,7,13392,93744
+TXN1874,07-05-2024,Monitor,Peripherals,North,Karthik,8,17012,136096
+TXN1875,23-08-2024,Mobile Phone,Electronics,South,Arjun,9,22727,204543
+TXN1876,18-07-2024,Smartwatch,Accessories,North,Ravi,6,10649,63894
+TXN1877,09-05-2024,Mouse,Peripherals,East,Ananya,5,-287,-1435
+TXN1878,07-12-2024,Tablet,Electronics,West,Suresh,2,28966,57932
+TXN1879,08-01-2024,Headphones,Accessories,North,Divya,5,4894,24470
+TXN1880,04-05-2024,Laptop,Electronics,West,Priya,1,55380,55380
+TXN1881,09-07-2024,Mobile Phone,Electronics,West,Ravi,4,20645,82580
+TXN1882,17-12-2024,Keyboard,Accessories,East,Priya,1,744,744
+TXN1883,25-12-2024,Mobile Phone,Electronics,South,Suresh,3,21998,65994
+TXN1884,12-10-2024,Keyboard,Accessories,South,Ananya,8,3503,28024
+TXN1885,18-12-2024,Monitor,Peripherals,South,Meena,6,18967,113802
+TXN1886,21-01-2024,Mouse,Peripherals,East,Arjun,8,1189,9512
+TXN1887,07-04-2024,Headphones,Accessories,East,Arjun,9,3924,35316
+TXN1888,20-05-2024,Headphones,Accessories,South,Arjun,2,4675,9350
+TXN1889,31-05-2024,Smartwatch,Accessories,West,Ananya,9,11503,103527
+TXN1890,22-11-2024,Monitor,Peripherals,North,Suresh,3,19616,58848
+TXN1891,13-11-2024,Tablet,Electronics,North,Divya,6,30953,185718
+TXN1892,07-04-2024,Mouse,Peripherals,East,Suresh,9,-469,-4221
+TXN1893,28-07-2024,Keyboard,Accessories,North,Ananya,2,894,1788
+TXN1894,07-03-2024,Headphones,Accessories,North,Arjun,1,3327,3327
+TXN1895,08-04-2024,Mobile Phone,Electronics,West,Arjun,1,22338,22338
+TXN1896,26-09-2024,Smartwatch,Accessories,South,Ravi,1,11500,11500
+TXN1897,07-01-2024,Tablet,Electronics,North,Arjun,8,31802,254416
+TXN1898,23-11-2024,Laptop,Electronics,West,Suresh,6,55285,331710
+TXN1899,28-12-2024,Laptop,Electronics,North,Ravi,10,54088,540880
+TXN1900,04-06-2024,Mobile Phone,Electronics,North,Ravi,4,23934,95736
+TXN1901,28-04-2024,Monitor,Peripherals,South,Priya,4,16791,67164
+TXN1902,12-10-2024,Monitor,Peripherals,East,Arjun,2,19138,38276
+TXN1903,25-12-2024,Monitor,Peripherals,South,Divya,2,16683,33366
+TXN1904,15-09-2024,Keyboard,Accessories,West,Suresh,3,2686,8058
+TXN1905,10-06-2024,Keyboard,Accessories,West,Suresh,6,2188,13128
+TXN1906,07-11-2024,Tablet,Electronics,South,Divya,10,30234,302340
+TXN1907,08-10-2024,Smartwatch,Accessories,West,Arjun,6,13938,83628
+TXN1908,22-07-2024,Laptop,Electronics,North,Priya,1,54165,54165
+TXN1909,03-06-2024,Laptop,Electronics,South,Suresh,5,53908,269540
+TXN1910,12-01-2024,Smartwatch,Accessories,South,Ravi,9,12094,108846
+TXN1911,20-01-2024,Mouse,Peripherals,South,Meena,6,-461,-2766
+TXN1912,06-07-2024,Tablet,Electronics,East,Ravi,4,29049,116196
+TXN1913,19-10-2024,Monitor,Peripherals,South,Ravi,10,19759,197590
+TXN1914,15-06-2024,Mouse,Peripherals,North,Meena,3,899,2697
+TXN1915,20-01-2024,Monitor,Peripherals,North,Suresh,2,19195,38390
+TXN1916,27-06-2024,Monitor,Peripherals,North,Karthik,7,19810,138670
+TXN1917,30-11-2024,Laptop,Electronics,East,Ananya,7,53221,372547
+TXN1918,12-06-2024,Headphones,Accessories,South,Priya,6,4557,27342
+TXN1919,26-01-2024,Monitor,Peripherals,North,Karthik,8,19083,152664
+TXN1920,09-08-2024,Smartwatch,Accessories,South,Suresh,7,10606,74242
+TXN1921,12-02-2024,Mouse,Peripherals,North,Divya,10,1952,19520
+TXN1922,14-05-2024,Mobile Phone,Electronics,West,Priya,7,22055,154385
+TXN1923,10-03-2024,Mouse,Peripherals,West,Divya,9,-289,-2601
+TXN1924,29-11-2024,Tablet,Electronics,South,Karthik,9,30523,274707
+TXN1925,06-02-2024,Smartwatch,Accessories,North,Ravi,7,11324,79268
+TXN1926,09-12-2024,Monitor,Peripherals,East,Karthik,7,17496,122472
+TXN1927,13-06-2024,Keyboard,Accessories,North,Meena,10,3184,31840
+TXN1928,27-03-2024,Keyboard,Accessories,West,Priya,10,3865,38650
+TXN1929,13-08-2024,Laptop,Electronics,East,Priya,4,53817,215268
+TXN1930,13-02-2024,Mobile Phone,Electronics,South,Meena,1,20995,20995
+TXN1931,08-01-2024,Keyboard,Accessories,West,Arjun,2,1749,3498
+TXN1932,12-01-2024,Keyboard,Accessories,South,Karthik,4,3531,14124
+TXN1933,06-10-2024,Smartwatch,Accessories,South,Ananya,9,11978,107802
+TXN1934,11-07-2024,Laptop,Electronics,North,Meena,5,53697,268485
+TXN1935,12-04-2024,Smartwatch,Accessories,North,Ravi,1,11904,11904
+TXN1936,17-07-2024,Smartwatch,Accessories,North,Ananya,6,13540,81240
+TXN1937,29-05-2024,Monitor,Peripherals,North,Suresh,4,17559,70236
+TXN1938,05-09-2024,Mobile Phone,Electronics,West,Ananya,3,20814,62442
+TXN1939,21-01-2024,Tablet,Electronics,East,Arjun,9,29248,263232
+TXN1940,20-07-2024,Headphones,Accessories,East,Suresh,1,3920,3920
+TXN1941,16-11-2024,Smartwatch,Accessories,East,Ananya,4,12053,48212
+TXN1942,16-11-2024,Smartwatch,Accessories,North,Meena,7,13647,95529
+TXN1943,25-04-2024,Headphones,Accessories,West,Priya,6,6174,37044
+TXN1944,14-02-2024,Monitor,Peripherals,South,Divya,9,19934,179406
+TXN1945,03-05-2024,Headphones,Accessories,East,Suresh,7,6475,45325
+TXN1946,17-08-2024,Headphones,Accessories,South,Karthik,4,5172,20688
+TXN1947,11-03-2024,Smartwatch,Accessories,South,Divya,9,13725,123525
+TXN1948,15-03-2024,Headphones,Accessories,North,Priya,6,2777,16662
+TXN1949,11-06-2024,Headphones,Accessories,East,Divya,1,5635,5635
+TXN1950,29-07-2024,Smartwatch,Accessories,East,Priya,8,13054,104432
+TXN1951,06-04-2024,Mobile Phone,Electronics,North,Meena,3,20756,62268
+TXN1952,06-11-2024,Tablet,Electronics,South,Ananya,10,28951,289510
+TXN1953,02-07-2024,Mobile Phone,Electronics,West,Suresh,8,20549,164392
+TXN1954,04-04-2024,Monitor,Peripherals,South,Priya,8,17940,143520
+TXN1955,08-04-2024,Tablet,Electronics,North,Meena,1,29673,29673
+TXN1956,30-07-2024,Tablet,Electronics,South,Ravi,4,31103,124412
+TXN1957,31-03-2024,Mouse,Peripherals,East,Arjun,10,906,9060
+TXN1958,06-05-2024,Monitor,Peripherals,North,Divya,7,19179,134253
+TXN1959,09-06-2024,Monitor,Peripherals,North,Ravi,10,19846,198460
+TXN1960,19-08-2024,Mouse,Peripherals,South,Divya,1,2495,2495
+TXN1961,21-01-2024,Monitor,Peripherals,North,Karthik,9,19134,172206
+TXN1962,29-05-2024,Mouse,Peripherals,East,Meena,7,2522,17654
+TXN1963,24-08-2024,Headphones,Accessories,North,Priya,7,3705,25935
+TXN1964,25-08-2024,Mouse,Peripherals,North,Priya,2,1859,3718
+TXN1965,26-10-2024,Headphones,Accessories,East,Arjun,7,4193,29351
+TXN1966,13-01-2024,Headphones,Accessories,South,Arjun,8,4917,39336
+TXN1967,16-02-2024,Smartwatch,Accessories,South,Ravi,6,12833,76998
+TXN1968,16-02-2024,Mobile Phone,Electronics,East,Ravi,8,22597,180776
+TXN1969,25-09-2024,Monitor,Peripherals,South,Divya,9,18507,166563
+TXN1970,08-10-2024,Monitor,Peripherals,South,Suresh,1,19146,19146
+TXN1971,16-10-2024,Headphones,Accessories,South,Priya,3,6058,18174
+TXN1972,30-12-2024,Laptop,Electronics,East,Arjun,7,54261,379827
+TXN1973,27-05-2024,Headphones,Accessories,South,Karthik,2,6180,12360
+TXN1974,02-01-2024,Smartwatch,Accessories,West,Arjun,1,11878,11878
+TXN1975,05-10-2024,Laptop,Electronics,West,Karthik,10,56615,566150
+TXN1976,21-04-2024,Mouse,Peripherals,West,Ravi,8,579,4632
+TXN1977,03-11-2024,Laptop,Electronics,East,Karthik,4,56613,226452
+TXN1978,26-01-2024,Headphones,Accessories,East,Ananya,3,2725,8175
+TXN1979,15-03-2024,Laptop,Electronics,East,Suresh,10,56432,564320
+TXN1980,14-02-2024,Laptop,Electronics,South,Priya,2,54707,109414
+TXN1981,10-12-2024,Smartwatch,Accessories,South,Arjun,10,12707,127070
+TXN1982,23-10-2024,Keyboard,Accessories,East,Suresh,1,881,881
+TXN1983,07-07-2024,Monitor,Peripherals,West,Ravi,2,19106,38212
+TXN1984,29-05-2024,Mouse,Peripherals,East,Suresh,3,-601,-1803
+TXN1985,26-09-2024,Monitor,Peripherals,South,Ananya,9,16859,151731
+TXN1986,25-02-2024,Mobile Phone,Electronics,East,Divya,8,22965,183720
+TXN1987,07-11-2024,Keyboard,Accessories,East,Priya,5,2652,13260
+TXN1988,10-11-2024,Mouse,Peripherals,West,Arjun,9,1886,16974
+TXN1989,02-04-2024,Tablet,Electronics,North,Ravi,5,28792,143960
+TXN1990,13-01-2024,Mouse,Peripherals,South,Divya,2,1920,3840
+TXN1991,30-07-2024,Laptop,Electronics,South,Ananya,6,54432,326592
+TXN1992,23-11-2024,Tablet,Electronics,North,Meena,5,29042,145210
+TXN1993,02-06-2024,Keyboard,Accessories,East,Suresh,1,966,966
+TXN1994,21-07-2024,Laptop,Electronics,East,Suresh,3,53794,161382
+TXN1995,10-12-2024,Mouse,Peripherals,North,Priya,8,2165,17320
+TXN1996,03-09-2024,Headphones,Accessories,East,Arjun,8,6153,49224
+TXN1997,30-07-2024,Laptop,Electronics,East,Ananya,9,54226,488034
+TXN1998,16-04-2024,Keyboard,Accessories,South,Meena,6,771,4626
+TXN1999,16-01-2024,Keyboard,Accessories,South,Divya,7,3066,21462
